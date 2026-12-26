@@ -126,7 +126,7 @@ export default function Projects() {
             <span className="h-px flex-1 bg-line" aria-hidden />
           </div>
         </Reveal>
-        <div className="grid gap-5 md:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-2">
           {more.map((project, i) => (
             <Reveal key={project.name} delay={i * 80} className="h-full">
               <a

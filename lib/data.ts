@@ -171,6 +171,24 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: "Claridy",
+    node: "claridy@prod",
+    category: "Agentic Finance Platform",
+    description:
+      "An AI agent platform for accounts payable that runs inside a company's existing ERP — reading invoices, matching them to purchase orders and routing approvals, with an audit trail for every step.",
+    impact:
+      "Building Phoenix LiveView interfaces and Ecto data models for the platform as a senior engineer.",
+    tags: ["Elixir", "Phoenix", "LiveView", "Ecto", "Alpine.js"],
+    url: "https://www.claridy.ai/",
+    highlights: ["AI agents", "Real-time UI", "Finance ops"],
+    caseStudy: {
+      problem: "Finance teams lose time keying in invoices, matching them to purchase orders and chasing approvals by hand.",
+      approach: "LiveView interfaces with Alpine.js for fast, interactive screens, backed by carefully designed Ecto schemas and migrations for consistent data.",
+      result: "A live platform where AI agents handle invoice processing inside the customer's own ERP.",
+    },
+    featured: true,
+  },
+  {
     name: "Pitchear",
     node: "pitchear@prod",
     category: "Live Football Audio",
@@ -287,6 +305,16 @@ export const projects: Project[] = [
       "RESTful APIs for a global non-profit, with AWS S3 cloud infrastructure for secure, efficient storage under high-traffic workloads.",
     tags: ["Elixir", "Phoenix", "REST", "AWS S3"],
     url: "https://internationallifeline.com/",
+    featured: false,
+  },
+  {
+    name: "Fundel",
+    node: "fundel@prod",
+    category: "Sports Club Fundraising",
+    description:
+      "A platform that helps Norwegian sports clubs raise money through sponsorship deals, member benefits and live digital raffles paid for with Vipps.",
+    tags: ["Fundraising", "Payments", "Mobile app"],
+    url: "https://fundel.no/",
     featured: false,
   },
 ];
