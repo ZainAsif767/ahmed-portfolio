@@ -171,6 +171,24 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: "Pitchear",
+    node: "pitchear@prod",
+    category: "Live Football Audio",
+    description:
+      "A subscription audio service that delivers live football match coverage — goals, cards, VAR decisions, stats and odds across major European leagues — so fans can follow up to six games at once, hands free.",
+    impact:
+      "Core developer and founding engineer: built the product from the ground up in Python and TypeScript.",
+    tags: ["Python", "TypeScript", "Real-time", "Audio", "Live data"],
+    url: "https://pitchear.com/",
+    highlights: ["Founding engineer", "Live data", "Subscriptions"],
+    caseStudy: {
+      problem: "Football fans can't always watch or keep an eye on a screen — at work, with family, or driving — but still want to follow several matches live.",
+      approach: "Turned live third-party match data (goals, cards, VAR, stats) into spoken updates for up to six games at once, with subscription plans, an account area and a free demo.",
+      result: "A live product at pitchear.com that lets fans follow their games hands free and eyes free.",
+    },
+    featured: true,
+  },
+  {
     name: "Catchpole",
     node: "catchpole@prod",
     category: "Cybersecurity Platform",
